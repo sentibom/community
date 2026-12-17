@@ -1,0 +1,11 @@
+name: Question
+description: Une question sur l'usage de SentiBOM / A question about using SentiBOM
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: Ne collez ni secret ni donnée confidentielle. / Do not paste secrets or confidential data.
+    validations:
+      required: true

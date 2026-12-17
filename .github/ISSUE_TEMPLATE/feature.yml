@@ -1,0 +1,20 @@
+name: Idée / Feature request
+description: Proposer une amélioration / Suggest an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Besoin / Need
+      description: Quel problème voulez-vous résoudre ? / What problem do you want to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposition / Proposal
+  - type: input
+    id: ecosystem
+    attributes:
+      label: Écosystème / Ecosystem
+      placeholder: "Gradle, Maven, npm, iOS…"

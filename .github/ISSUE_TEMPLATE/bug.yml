@@ -1,0 +1,40 @@
+name: Bug
+description: Un comportement inattendu de SentiBOM / Unexpected behavior
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pas de faille de sécurité ici : écrivez à security@sentibom.com. Ne collez ni secret ni donnée confidentielle.
+        No security vulnerabilities here: email security@sentibom.com. Do not paste secrets or confidential data.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Composant / Component
+      options: [Plugin Gradle, Commande sentibom, Documentation, Autre / Other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de SentiBOM / SentiBOM version
+      placeholder: "2026.12.17"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environnement / Environment
+      placeholder: "Gradle 9.8, JDK 21, Windows 11"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes pour reproduire / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Résultat attendu et obtenu / Expected and actual result
+    validations:
+      required: true
